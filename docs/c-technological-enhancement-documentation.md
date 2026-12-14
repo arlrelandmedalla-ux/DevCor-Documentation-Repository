@@ -1,0 +1,77 @@
+# C. Technological Enhancement Documentation
+
+## Description of the selected technology
+
+The approved proposal selects a Next.js/React frontend, Node.js/Express backend, Google Gemini for English/Tagalog conversational AI, and the browser Web Speech API for speech interaction. It also proposes an About Us gallery filterable by year and month.
+
+The **actual implementation differs**: the system repository uses static HTML/CSS/JavaScript for the frontend and Node.js serverless API handlers on Vercel. No Next.js, React, or Express dependency is declared. Gemini and browser speech are implemented. The reason for this architecture change is not documented in the supplied proposal and should be confirmed by the group or instructor; this document does not claim the planned frameworks were used.
+
+## Technical specifications and configuration
+
+| Technology | Specification/configuration |
+| --- | --- |
+| Approved frontend/backend plan | Next.js/React and Node.js/Express, as stated in the proposal; these are not present in the current source dependency manifests. |
+| Google Gemini | Accessed server-side through `@google/genai` (`^3.3.0`). `GEMINI_API_KEY` is required. The source default is `gemini-3.5-flash-lite`; `GEMINI_MODEL` and `GEMINI_TRANSLATION_MODEL` can override model selection. |
+| SendGrid | Accessed through `@sendgrid/mail` (`^8.1.6`). `SENDGRID_API_KEY` enables delivery; `TO_EMAIL` and `FROM_EMAIL` configure recipient and sender. |
+| Vercel Blob | Accessed through `@vercel/blob` (`2.4.0`). `BLOB_READ_WRITE_TOKEN` enables optional live gallery publishing and production manifest access. |
+| Web Speech API | Uses browser-provided speech recognition and speech synthesis where available; microphone permission and browser support are required for recognition. |
+| Runtime | Node.js 22 or newer for the locked Google GenAI SDK dependency; npm installs locked package versions. |
+
+All secrets belong in local ignored environment files or hosting-provider settings, never in source control. The system repository's [environment template](https://github.com/arlrelandmedalla-ux/DevCor-SE2/blob/main/.env.example) contains no live credentials.
+
+## Explanation of the integration process
+
+1. The browser sends a request to a root API route.
+2. The root route delegates to its maintained handler under `Awesome-main/api/`.
+3. The handler validates the HTTP method and relevant request fields.
+4. For AI tasks, the handler reads the Gemini API key on the server and sends a prompt to Gemini.
+5. For contact submissions, the handler validates required fields and sends an email through SendGrid.
+6. For live gallery reads/publishing, the gallery handler uses Vercel Blob when the token is configured.
+7. The API returns JSON to the browser. The browser renders the answer, translation, caption, status, or gallery content.
+
+No application database is involved in these flows.
+
+## Algorithms, models, or processing methods
+
+- **Assistant responses:** The API uses a hosted Gemini model with curated website context, action-specific instructions, structured JSON response schemas, and validation before returning results.
+- **Translations:** The translation action requests text in the opposite supported language and validates that a non-empty translation was returned. Successful translations are cached in process memory for a limited time.
+- **Voice interaction:** The browser uses its available speech-recognition interface for voice input and speech synthesis for reading assistant responses; available voices and recognition support depend on the browser.
+- **Gallery captions:** The handler accepts a JPEG data URL, checks image content and size, applies an in-memory per-client request limit, and asks Gemini for a concise title and description. For video captions, the client supplies JPEG preview frames.
+- **Gallery date filtering:** The frontend filters generated gallery records using the selected year and month.
+- **Gallery manifest generation:** The build script scans year folders, accepts supported date-based media filenames, validates calendar dates, and creates JSON metadata using configured captions or defaults.
+- **Gallery versioning and publishing:** The Blob integration compares media versions and publishes changed files with a generated manifest when configured.
+
+These methods describe implementation, not independently measured quality or performance.
+
+## Data flow and interaction between system components
+
+See the [system architecture diagrams](system-architecture.md). In summary:
+
+- Browser speech recognition → assistant UI/API → Gemini → structured response → optional browser speech synthesis.
+- Browser → assistant API → Gemini → browser.
+- Browser → contact API → SendGrid → configured recipient.
+- Build scripts → source gallery assets/captions → generated manifest and static output.
+- Optional gallery publishing → Vercel Blob → gallery-manifest API → browser.
+
+## Actual outputs and results generated by the technology
+
+The implemented API output formats include:
+
+- Assistant responses containing an answer, detected language, and (for answer actions) an escalation indicator.
+- Translation responses containing translated text and the target language.
+- Gallery-caption responses containing a short title and description.
+- Contact API success or error status messages.
+- A JSON gallery manifest containing gallery item metadata.
+
+The proposal lists expected improvements such as reduced reading friction, improved accessibility, and higher client engagement. Those are expected outcomes, not measured results. **Actual sample outputs and measured results are pending the group's Google Form evidence.** No response-quality score, successful delivery rate, or performance measurement is claimed here.
+
+## Technical limitations and considerations
+
+- Gemini responses depend on external service availability, model behavior, prompt context, and valid API configuration; generated content still requires appropriate review.
+- Gemini model weights are hosted by Google and are not included in the repository.
+- The caption endpoint accepts JPEG image data with a 1 MB size limit and uses an in-memory limit of 10 requests per minute per client IP per running instance; this is not a shared persistent rate-limit store.
+- SendGrid email delivery depends on a valid API key, verified sender configuration, and provider availability.
+- Browser speech functionality varies by browser and requires microphone permission for recognition.
+- Vercel Blob is optional object storage; live gallery access in Vercel requires its token. It does not provide database features.
+- The gallery displays supplied media and captions but does not independently verify awards, eligibility, or completed client engagements.
+- The application has no database-backed persistence for contact submissions or assistant conversations.
