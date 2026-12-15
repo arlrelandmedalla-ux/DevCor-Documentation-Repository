@@ -27,7 +27,9 @@ See the [public authorization record](evidence/authorization/final-testing-autho
 
 A read-only Vercel CLI inspection of the URL above resolved its current alias to [`awesome-main-4-hnalexy7b-rai-6cf3.vercel.app`](https://awesome-main-4-hnalexy7b-rai-6cf3.vercel.app/). Vercel reported the deployment as **READY**, with target **production**, created **December 15, 2026 at 00:40:44 (+08:00)**, and a reported **14,218 ms time-to-ready**. This is deployment-readiness time, not a user-facing response-time or load-test result.
 
-This current production record postdates the authorized December 2–9 testing period. The Vercel deployment list returned no record dated within that period. Therefore, this metadata does **not** establish that the authorized activities used this production deployment, identify the build shown in the supplied media, or verify a staging deployment during the authorized window. The original/authorized-period deployment date and duration remain unverified. No site interaction or deployment was performed during this metadata check.
+The Vercel dashboard identifies the current production deployment as coming from the system repository's `main` branch at commit `fb7eda4` (`Prepare repository name DevCor-SE2`); its deployment list shows the current Dec 15 records, then jumps to Nov 28. The dashboard also states that deployment retention is enabled and older deployments may be deleted. A read-only CLI query for Preview deployments returned zero records on Dec 16. Thus, no deployment from Dec 2–9 is currently visible in the returned records, but retention means that absence does **not** prove no such deployment existed.
+
+The current production record postdates the authorized testing period. This metadata does **not** establish that the authorized activities used this production deployment, identify the build shown in the supplied media, or verify which staging/test deployment was active during Dec 2–9. The deployment actually used for the authorized test period remains unconfirmed. No site interaction or deployment was performed during these metadata checks.
 
 ### Authorization version note
 
@@ -59,7 +61,7 @@ The following requested evidence still has publication or verification gaps:
 | --- | --- |
 | Dated assistant screen and gallery-filter result | Not available as a verified screenshot. No sample AI response or selected year/month result is claimed. |
 | Current Vercel deployment record with timestamp/status | Retrieved read-only on Dec 16: current alias target is READY/production, created Dec 15 at 00:40:44 (+08:00), with 14,218 ms reported time-to-ready. This is outside the authorized window and does not identify its test build. |
-| Vercel deployment during the authorized Dec 2–9 period | No matching record appeared in the deployment list returned on Dec 16; the actual staging/test deployment and its duration remain unverified. |
+| Vercel deployment during the authorized Dec 2–9 period | No matching record is currently visible in the returned production list, and the Preview query returned zero records. Retention is enabled, so the historical staging/test deployment and its duration remain unverified rather than confirmed absent. |
 | Identifiable stakeholder-use photograph | The supplied December 9 photo is cropped to exclude the person. No identifiable image is published. |
 | Supplied videos | Listed in D, but not included because their contents have not been reviewed for personal/confidential information. |
 

@@ -7,7 +7,7 @@ This section combines:
 1. The group's supplied **Integrated System Evaluation and Stakeholder Feedback Form** and its CSV export (four submitted responses dated December 10–11, 2026).
 2. The signed client authorization letter for staging-site testing and the testing photos/videos supplied for December 2, 4, and 9, 2026.
 3. The system repository's automated test suite, build command, and production-dependency audit run from the project workspace on December 16, 2026.
-4. Read-only Vercel deployment metadata inspected on December 16, 2026. This confirmed the current alias target and does not establish which deployment was used during the authorized testing period.
+4. Read-only Vercel dashboard and CLI metadata inspected on December 16, 2026. These confirmed the current production target; deployment retention is enabled, so the available history does not identify which deployment was used during the authorized testing period.
 
 The CSV contains respondent names and organization information. This report does not reproduce those direct identifiers. The original CSV is left unchanged outside this documentation repository; the statistics below are an aggregate summary. Preserve the submitted evaluation export as the group's official source record.
 
