@@ -125,3 +125,17 @@ The implementation returns the following output types:
 
 The survey CSV records respondent ratings and qualitative observations; it does not contain captured API payloads or measured AI-accuracy data.
 
+## Identified errors and technical limitations
+
+- One respondent mentioned minor issues but gave no details, steps, or affected component; no reproducible defect can be identified from that statement.
+- No major error was described in the remaining feedback.
+- The survey has a small sample of four and contains at least one potentially off-scope evaluator response; it is not representative statistical proof.
+- Automated tests use mocks for external integrations and do not establish live service availability.
+- Performance and security tests were not performed.
+
+## Corrective actions taken
+
+No post-evaluation code correction can be linked to the unspecified “few minor issues” because the respondent did not provide details and no defect ticket or reproduction was supplied. Do not claim that a particular bug was fixed on the basis of this survey alone.
+
+The development team should log a reproducible issue if the respondent clarifies the minor issue. Existing safeguards and validations are described in [Technical Implementation](technical-implementation.md), but they are not represented as corrective actions caused by this evaluation.
+
