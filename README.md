@@ -11,6 +11,9 @@ The application source code is maintained in [DevCor-SE2](https://github.com/arl
 - [A. Existing System Information](docs/a-existing-system-information.md)
 - [B. System Implementation Information](docs/b-system-implementation-information.md)
 - [C. Technological Enhancement Documentation](docs/c-technological-enhancement-documentation.md)
+- [D. Actual System Testing Records](docs/d-actual-system-testing-records.md)
+- [E. Deployment Records](docs/e-deployment-records.md)
+- [F. Issues, Corrections, and Improvements](docs/f-issues-corrections-improvements.md)
 
 ## Supporting documentation
 
@@ -23,6 +26,6 @@ The application source code is maintained in [DevCor-SE2](https://github.com/arl
 
 ## Scope and evidence
 
-The documents distinguish the proposal's baseline system from the current implementation in the linked system repository. The website does not use a database; see the database document for the explicit **Not applicable (N/A)** rationale. No user or stakeholder feedback is represented here because no verified feedback records were supplied. Unverified individual owner details and the reason for the implementation-stack variance are marked for confirmation rather than guessed.
+The documents distinguish the proposal's baseline system from the current implementation in the linked system repository. The website does not use a database; see the database document for the explicit **Not applicable (N/A)** rationale. Sections D and E summarize evaluation responses without reproducing respondent names. Unverified individual owner details and the reason for the implementation-stack variance are marked for confirmation rather than guessed.
 
-Testing procedures/results and deployment records are intentionally deferred until the group provides the corresponding Google Form information. They will be documented separately and will not be guessed or fabricated.
+Sections D-F summarize the four supplied evaluation-form responses, authorized staging-test period, evidence inventory, and automated test/build runs performed for this documentation. The latest signed final letter authorizes staging testing Dec 2–9, 2026; an earlier Dec 2–8 copy is superseded. Redacted/cropped Dec 4 and Dec 9 image derivatives are included; personal information, the signed letter, and unreviewed videos are not. Confirm any required consent before public release.

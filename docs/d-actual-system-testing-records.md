@@ -98,9 +98,9 @@ Scores below are arithmetic means of numeric responses in each form section. N/A
 
 ## Automated test results
 
-**Run date:** December 16, 2026  
-**Command:** `npm test`  
-**Result:** **15 tests passed; 0 failed.**
+- **Run date:** December 16, 2026
+- **Command:** `npm test`
+- **Result:** **15 tests passed; 0 failed.**
 
 Coverage in the executed suite:
 
@@ -122,9 +122,9 @@ These tests verify selected code behavior; they do not prove every browser workf
 
 ## Build result and generated output
 
-**Run date:** December 16, 2026  
-**Command:** `npm run build`  
-**Result:** Build completed successfully, generated a gallery manifest with **4 media items**, and prepared the root `public/` deployment output.
+- **Run date:** December 16, 2026
+- **Command:** `npm run build`
+- **Result:** Build completed successfully, generated a gallery manifest with **4 media items**, and prepared the root `public/` deployment output.
 
 This is a local build result, not evidence of a new production deployment.
 
