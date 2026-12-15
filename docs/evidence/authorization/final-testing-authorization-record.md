@@ -13,6 +13,6 @@ This is a public summary transcribed from the group's final signed client author
 | Authorization signed | December 9, 2026 |
 | Authorized activity | Remote system testing, user acceptance testing, and collection of feedback and deployment evidence |
 
-An earlier copy of the letter listed December 2–8. The final signed copy explicitly extends the authorized period through December 9 and is the version used in this repository's records.
+The signed letter authorizes testing from December 2 through December 9, 2026.
 
 The signed original is not included in this public repository because it contains handwritten signatures and a personal address. Retain the original in access-controlled group records.

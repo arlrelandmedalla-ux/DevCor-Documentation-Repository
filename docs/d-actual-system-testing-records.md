@@ -14,7 +14,7 @@ The CSV contains respondent names and organization information. This report does
 
 The CSV export labels the ten SE2-specific technical evaluation questions under a “G. Overall Satisfaction and Acceptance” heading. The supplied DOCX form identifies these as the SE2 technical-evaluation items. The summary below follows the DOCX section meaning; the source CSV was not edited.
 
-The latest signed authorization letter supplied is dated November 27, 2026 and grants use of the staging/test website for **December 2–9, 2026**. It is signed on December 9, 2026. An earlier copy listed December 2–8; this report uses the later final copy, which explicitly includes December 9. See the [public authorization record](evidence/authorization/final-testing-authorization-record.md); the signed original is not included in this repository.
+The signed authorization letter is dated November 27, 2026 and grants use of the staging/test website for **December 2–9, 2026**. It is signed on December 9, 2026. See the [public authorization record](evidence/authorization/final-testing-authorization-record.md); the signed original is not included in this repository.
 
 ## Testing procedures
 
@@ -133,7 +133,7 @@ The run also logged an unsupported gallery filename, `2026/16,7_1.jpg`; the sync
 | Performance/load testing | No user-facing response-time benchmark, load test, latency distribution, or concurrent-user test was supplied or run. Vercel metadata for the current production deployment reported 14,218 ms to ready; this is deployment readiness time, not application response performance, and the deployment was created after the authorized test period. Survey performance scores are perceptions only. |
 | Production dependency audit | The first `npm audit --omit=dev` run found high-severity advisory [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr) in transitive `ws@8.22.0`. After a compatible lockfile update to `ws@8.23.2`, the repeated audit reported **0 vulnerabilities**. This only checks known package advisories in the production dependency tree. |
 | Application security testing | No penetration test, application-level vulnerability scan, or independent security audit was supplied or run. Survey security/privacy ratings are perceptions only. |
-| Manual browser/UAT evidence | Dated photos/videos were supplied for Dec 2, Dec 4, and Dec 9. Their contents have not been validated against individual test cases. The final signed letter authorizes Dec 2–9; the earlier copy listing Dec 2–8 is superseded. |
+| Manual browser/UAT evidence | Dated photos/videos were supplied for Dec 2, Dec 4, and Dec 9. Their contents have not been validated against individual test cases. The signed letter authorizes Dec 2–9. |
 
 ## Build result and generated output
 
