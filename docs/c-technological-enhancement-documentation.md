@@ -63,7 +63,7 @@ The implemented API output formats include:
 - Contact API success or error status messages.
 - A JSON gallery manifest containing gallery item metadata.
 
-The proposal lists expected improvements such as reduced reading friction, improved accessibility, and higher client engagement. Those are expected outcomes, not measured results. **Actual sample outputs and measured results are pending the group's Google Form evidence.** No response-quality score, successful delivery rate, or performance measurement is claimed here.
+The proposal lists expected improvements such as reduced reading friction, improved accessibility, and higher client engagement. Those are expected outcomes, not measured results. The aggregate stakeholder evaluation and automated test/build results are recorded in [D. Actual System Testing Records](d-actual-system-testing-records.md). No captured assistant/API response payload or verified sample answer was supplied, so the output formats above are documented without presenting an unverified example. No response-quality score, successful delivery rate, or performance measurement is claimed here.
 
 ## Technical limitations and considerations
 

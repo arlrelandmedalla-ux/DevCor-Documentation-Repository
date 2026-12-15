@@ -69,7 +69,7 @@ Recommendations not implemented are not represented as rejected by the group; no
 | F-01 | Unspecified minor usability/software issue reported by one respondent | To be assessed | Needs clarification | Feature, browser/device, reproduction steps, screenshot, expected and actual behavior |
 | F-02 | Proposal technology stack differs from current implementation | To be assessed with instructor | Needs confirmation | Instructor/group decision on whether the stack variance is accepted or implementation must change |
 | F-03 | Potentially out-of-scope e-commerce/appointment/payment feedback | To be assessed with owner | Needs scope decision | Confirmation from evaluator and project owner |
-| F-04 | Authorization copies had different end dates: Dec 8 in the earlier copy and Dec 9 in the final copy | To be assessed | Resolved using final copy | Latest signed letter authorizes Dec 2–9, 2026 |
+| F-04 | Authorization copies had different end dates: Dec 8 in the earlier copy and Dec 9 in the final copy | N/A | Resolved using final copy | Latest signed letter authorizes Dec 2–9, 2026 |
 | F-05 | Staging contact-notification screenshot shows Formspree, while current source uses SendGrid | To be assessed | Needs confirmation | Identify the provider used by the tested deployment and whether/when it changed |
 
-Do not close or mark these as fixed until there is evidence of a correction and a corresponding retest.
+Keep unresolved software issues open until there is evidence of a correction and corresponding retest. F-04 is an authorization-document version discrepancy, resolved by using the final signed copy; it is not a software fix.

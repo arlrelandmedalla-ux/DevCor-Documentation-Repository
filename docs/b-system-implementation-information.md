@@ -74,4 +74,4 @@ API keys and tokens are read from server-side environment variables and must not
 - **Hosting architecture:** Vercel serves the static output and serverless API entry points. Provider credentials are configured in the hosting environment.
 - **External dependencies:** Gemini and SendGrid are required for their corresponding enabled features; Vercel Blob is optional for live gallery publishing.
 
-Testing procedures/results and detailed deployment records will be added after the group supplies the Google Form information.
+Testing procedures and results are documented in [D. Actual System Testing Records](d-actual-system-testing-records.md), and deployment evidence and outstanding deployment details are documented in [E. Deployment Records](e-deployment-records.md).

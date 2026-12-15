@@ -2,10 +2,9 @@
 
 ## Deployment partner or organization
 
-- **Hosting platform identified by the system repository:** Vercel.
+- **Hosting platform/deployment service:** Vercel; no separate deployment partner was identified.
 - **System owner/client:** Awesome Accounting Services.
 - **Client organization authorizing the test:** Awesome Accounting Services. Its signed authorization permits remote testing by the students and designated organization staff.
-- **Hosting platform:** Vercel.
 - **Separate deployment partner organization/profile:** Not identified in the supplied letter. Do not treat the hosting provider as a separate project partner without evidence.
 
 ## Deployment location
@@ -21,6 +20,8 @@ The signed client authorization letter states:
 - **Authorized testing period:** December 2–9, 2026 (eight calendar days).
 - **Access type:** Staging / Test Website is checked; Live Web Deployment is unchecked.
 - **Signature date:** December 9, 2026.
+
+See the [public authorization record](evidence/authorization/final-testing-authorization-record.md). The signed original is not included because it contains signatures and a personal address; keep the original in access-controlled group records.
 
 The original production deployment date and duration are **not provided**. The December 16 local build is not a deployment record.
 
@@ -48,13 +49,14 @@ Only genuine screenshots/photos from the actual deployed system or Vercel deploy
 
 > **[IMAGE E-2 — Contact form notification, December 4]** ![Redacted Formspree contact notification screenshot for the staging URL](evidence/deployment/2026-12-04-contact-notification-redacted.png). The screenshot shows a Formspree-branded notification and does not establish that the current SendGrid handler was deployed.
 
-> **[IMAGE E-3 — AI assistant in deployed environment]** Insert a dated screenshot of the assistant running on the deployed website, with private query data removed.
+The following requested evidence was not supplied in a reviewable, publication-ready form:
 
-> **[IMAGE E-4 — Deployed gallery filters]** Insert a dated screenshot showing year/month selection and corresponding gallery content.
-
-> **[IMAGE E-5 — Vercel staging deployment record]** Insert a screenshot of the Vercel deployment details showing project, deployment timestamp, status, and staging URL. Redact secrets and account identifiers that should not be public.
-
-> **[IMAGE E-6 — Stakeholder use or demonstration]** Insert an approved photo/screenshot of an actual demonstration or user session only if consent has been obtained.
+| Evidence item | Status |
+| --- | --- |
+| Dated assistant screen and gallery-filter result | Not available as a verified screenshot. No sample AI response or selected year/month result is claimed. |
+| Vercel deployment record with deployment timestamp/status | Not supplied; the authorized testing window is not a verified deployment date or duration. |
+| Identifiable stakeholder-use photograph | The supplied December 9 photo is cropped to exclude the person. No identifiable image is published. |
+| Supplied videos | Listed in D, but not included because their contents have not been reviewed for personal/confidential information. |
 
 ## Record completion checklist
 
@@ -63,6 +65,6 @@ Only genuine screenshots/photos from the actual deployed system or Vercel deploy
 - [ ] Confirm the Vercel project/deployment URL and current status.
 - [ ] Record the original deployment date, duration, and deployment identifier from Vercel.
 - [x] Verify that the final signed authorization includes December 9; the earlier Dec 2–8 copy is superseded.
-- [ ] Confirm whether Vercel is only the hosting platform or whether a separate partner supported deployment.
+- [x] Record Vercel as the hosting platform; no separate deployment partner was identified in the supplied evidence.
 - [x] Add redacted/cropped dated operational image evidence without respondent contact details or an identifiable tester.
-- [ ] Do not treat the local build result as a production deployment record.
+- [x] Distinguish the December 16 local build from a production deployment record.

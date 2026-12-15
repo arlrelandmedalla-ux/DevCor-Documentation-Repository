@@ -81,7 +81,7 @@ These limitations are from the approved proposal's baseline analysis, not measur
 
 The proposal states that the baseline system was **fully operational**, using manual client inquiry and response workflows. The system repository's GitHub About panel also displayed the deployment link [`awesome-main-4.vercel.app`](https://awesome-main-4.vercel.app).
 
-The proposal statement and listed URL are recorded as supplied; neither is a dated uptime check. Add the group's verified operational evidence from the Google Form when supplied. No current uptime test is claimed here.
+The proposal statement and listed URL are recorded as supplied; neither is a dated uptime check. The supplied evaluation CSV concerns the enhanced portal and does not independently establish the baseline system's prior operational status. No dated baseline uptime evidence or current uptime test is claimed here.
 
 ## Description of the intended system enhancement
 
