@@ -101,6 +101,8 @@ These tests verify selected code behavior; they do not prove every browser workf
 | Test type | Result/evidence |
 | --- | --- |
 | Automated code-level integration behavior | Some handler/helper boundaries are exercised with mocked Gemini/Blob behavior. No live Gemini, SendGrid, or Blob end-to-end integration test was run. The Dec 4 notification screenshot is branded Formspree, while current source uses SendGrid; confirm the staging configuration/provider history. |
+| Performance/load testing | No benchmark, load test, latency distribution, or concurrent-user result was supplied or run. Survey performance scores are perceptions only. |
+| Security testing | No penetration test, vulnerability scan, or independent security audit was supplied or run. Survey security/privacy ratings are perceptions only. |
 | Manual browser/UAT evidence | Dated photos/videos were supplied for Dec 2, Dec 4, and Dec 9. Their contents have not been validated against individual test cases. The final signed letter authorizes Dec 2–9; the earlier copy listing Dec 2–8 is superseded. |
 
 ## Build result and generated output
@@ -110,4 +112,16 @@ These tests verify selected code behavior; they do not prove every browser workf
 **Result:** Build completed successfully, generated a gallery manifest with **4 media items**, and prepared the root `public/` deployment output.
 
 This is a local build result, not evidence of a new production deployment.
+
+## Actual system outputs
+
+The implementation returns the following output types:
+
+- Assistant API: answer, language, and escalation flag for answer requests.
+- Translation API action: translated text and target language.
+- Gallery-caption API: generated title and short description.
+- Contact API in the current source: success or error status message after the SendGrid request. The supplied Dec 4 notification screenshot is branded Formspree; it is evidence of a Formspree-branded notification for a staging URL, not proof that the current SendGrid handler produced it.
+- Gallery-manifest API/build: JSON gallery item manifest.
+
+The survey CSV records respondent ratings and qualitative observations; it does not contain captured API payloads or measured AI-accuracy data.
 
