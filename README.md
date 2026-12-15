@@ -20,6 +20,8 @@ The application source code is maintained in [DevCor-SE2](https://github.com/arl
 - [System architecture and design diagrams](docs/system-architecture.md)
 - [Database documentation](docs/database-documentation.md)
 - [Technical implementation details](docs/technical-implementation.md)
+- [User manual](docs/user-manual.md)
+- [Technical manual](docs/technical-manual.md)
 - [Technology specifications and justifications](docs/technology-specifications.md)
 - [Project overview](docs/project-documentation.md)
 - [Existing system analysis](docs/existing-system-analysis.md)
