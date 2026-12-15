@@ -28,6 +28,18 @@ The original production deployment date and duration are **not provided**. The D
 
 An earlier copy of the letter listed December 2–8. The latest signed final copy explicitly authorizes December 2–9, and is used as the controlling record here. The December 9 evidence date is therefore within the final authorized period; the specific activity shown in the photo/video has not been independently validated.
 
+## Staging system URL and operational evidence
+
+The signed letter identifies [`https://accessibility-enhanced-accounting-web-portal.vercel.app/`](https://accessibility-enhanced-accounting-web-portal.vercel.app/) and marks it as the **staging/test website**, not a live deployment. The proposal states the existing system was operational. Four evaluation respondents later reported personal use or testing in CSV responses submitted December 10–11, 2026.
+
+The supplied testing media are labeled December 2, 4, and 9; see the inventory in [D. Actual System Testing Records](d-actual-system-testing-records.md). A redacted December 4 email-notification screenshot identifies a Formspree-branded contact submission associated with the staging URL. The current source repository uses SendGrid, so the tested deployment's provider is unverified. A screen-only crop from the December 9 photo is also included; its date is within the final authorized period, but the activity shown has not been validated against a test case. These records do not establish continuous uptime, exact Vercel deployment timestamps, or which build each respondent used.
+
+## User and stakeholder observations
+
+The four anonymous respondents included a client/system owner, an IT/technical evaluator, an actual system user, and an intended user. All recommended acceptance for actual use and said they would use/recommend the system and participate in follow-up evaluation.
+
+Comments described the ask-a-question feature and easier inquiry/information access as useful. One respondent reported unspecified minor issues; one evaluator provided comments about e-commerce, appointment scheduling, and payment options that may not apply to the approved accounting portal. See [D. Actual System Testing Records](d-actual-system-testing-records.md) for anonymized aggregate results and caveats.
+
 ## Deployment image and evidence labels
 
 Only genuine screenshots/photos from the actual deployed system or Vercel deployment record are included. The December 4 notification has been redacted; the December 9 photo is cropped to the portal screen to exclude the person.
