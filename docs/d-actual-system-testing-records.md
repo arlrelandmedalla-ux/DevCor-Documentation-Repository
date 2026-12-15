@@ -8,6 +8,7 @@ This section combines:
 2. The signed client authorization letter for staging-site testing and the testing photos/videos supplied for December 2, 4, and 9, 2026.
 3. The system repository's automated test suite, build command, and production-dependency audit run from the project workspace on December 16, 2026.
 4. Read-only Vercel dashboard and CLI metadata inspected on December 16, 2026. These confirmed the current production target; deployment retention is enabled, so the available history does not identify which deployment was used during the authorized testing period.
+5. Project-proponent report on December 16, 2026 that the testing URL was `https://accessibility-enhanced-accounting-web-portal.vercel.app/`, the same URL named in the authorization letter. The historical deployment ID/build was not supplied.
 
 The CSV contains respondent names and organization information. This report does not reproduce those direct identifiers. The original CSV is left unchanged outside this documentation repository; the statistics below are an aggregate summary. Preserve the submitted evaluation export as the group's official source record.
 
@@ -20,6 +21,7 @@ The latest signed authorization letter supplied is dated November 27, 2026 and g
 ### Stakeholder evaluation procedure
 
 - Client authorization identifies the site as a **staging/test website**, not a live web deployment, and authorizes remote testing by the organization and designated staff during the stated period.
+- The project proponent reported that the URL used was `https://accessibility-enhanced-accounting-web-portal.vercel.app/`; this confirms the reported domain, not the historical Vercel deployment ID or environment target.
 - The letter describes remote navigation, user acceptance testing against actual workflows, and collection of observations, technical issues, evaluation feedback, and screenshots/photos.
 - Respondents selected their relationship to the system and whether they personally used or tested it.
 - They rated 30 general system statements and 10 SE2-specific technical statements on the form's 5-to-1 Likert scale, with N/A available.
