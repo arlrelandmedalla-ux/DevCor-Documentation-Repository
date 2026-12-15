@@ -6,7 +6,8 @@ This section combines:
 
 1. The group's supplied **Integrated System Evaluation and Stakeholder Feedback Form** and its CSV export (four submitted responses dated December 10–11, 2026).
 2. The signed client authorization letter for staging-site testing and the testing photos/videos supplied for December 2, 4, and 9, 2026.
-3. The system repository's automated test suite and build command run from the project workspace on December 16, 2026.
+3. The system repository's automated test suite, build command, and production-dependency audit run from the project workspace on December 16, 2026.
+4. Read-only Vercel deployment metadata inspected on December 16, 2026. This confirmed the current alias target and does not establish which deployment was used during the authorized testing period.
 
 The CSV contains respondent names and organization information. This report does not reproduce those direct identifiers. The original CSV is left unchanged outside this documentation repository; the statistics below are an aggregate summary. Preserve the submitted evaluation export as the group's official source record.
 
@@ -48,6 +49,16 @@ npm run build
 ```
 
 The build synchronizes source gallery media, generates the gallery manifest, and stages the Vercel static output.
+
+### Production dependency audit procedure
+
+From the system repository root, run:
+
+```sh
+npm audit --omit=dev
+```
+
+The initial December 16 audit found a high-severity advisory affecting transitive dependency `ws@8.22.0`. The compatible lockfile fix was applied with `npm audit fix`, updating `ws` to `8.23.2`; the repeated production-dependency audit reported zero vulnerabilities. This dependency check is not an application penetration test or a complete security audit.
 
 ## Dated client testing evidence supplied
 
@@ -110,14 +121,16 @@ Coverage in the executed suite:
 - Gallery synchronization for valid media, unsupported filenames, additions, renames, and deletions.
 
 These tests verify selected code behavior; they do not prove every browser workflow or live external service works in production.
+The run also logged an unsupported gallery filename, `2026/16,7_1.jpg`; the synchronization test verifies that unsupported user files are preserved rather than treated as valid dated gallery media.
 
 ## Integration, performance, and security testing
 
 | Test type | Result/evidence |
 | --- | --- |
 | Automated code-level integration behavior | Some handler/helper boundaries are exercised with mocked Gemini/Blob behavior. No live Gemini, SendGrid, or Blob end-to-end integration test was run. The Dec 4 notification screenshot is branded Formspree, while current source uses SendGrid; confirm the staging configuration/provider history. |
-| Performance/load testing | No benchmark, load test, latency distribution, or concurrent-user result was supplied or run. Survey performance scores are perceptions only. |
-| Security testing | No penetration test, vulnerability scan, or independent security audit was supplied or run. Survey security/privacy ratings are perceptions only. |
+| Performance/load testing | No user-facing response-time benchmark, load test, latency distribution, or concurrent-user test was supplied or run. Vercel metadata for the current production deployment reported 14,218 ms to ready; this is deployment readiness time, not application response performance, and the deployment was created after the authorized test period. Survey performance scores are perceptions only. |
+| Production dependency audit | The first `npm audit --omit=dev` run found high-severity advisory [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr) in transitive `ws@8.22.0`. After a compatible lockfile update to `ws@8.23.2`, the repeated audit reported **0 vulnerabilities**. This only checks known package advisories in the production dependency tree. |
+| Application security testing | No penetration test, application-level vulnerability scan, or independent security audit was supplied or run. Survey security/privacy ratings are perceptions only. |
 | Manual browser/UAT evidence | Dated photos/videos were supplied for Dec 2, Dec 4, and Dec 9. Their contents have not been validated against individual test cases. The final signed letter authorizes Dec 2–9; the earlier copy listing Dec 2–8 is superseded. |
 
 ## Build result and generated output
@@ -126,7 +139,7 @@ These tests verify selected code behavior; they do not prove every browser workf
 - **Command:** `npm run build`
 - **Result:** Build completed successfully, generated a gallery manifest with **4 media items**, and prepared the root `public/` deployment output.
 
-This is a local build result, not evidence of a new production deployment.
+This is a local build result, not evidence of a new production deployment. After the dependency lockfile update, `npm test` again passed **15 tests with 0 failures**, `npm run build` completed successfully, and `npm audit --omit=dev` reported **0 vulnerabilities**.
 
 ## Actual system outputs
 
@@ -140,17 +153,30 @@ The implementation returns the following output types:
 
 The survey CSV records respondent ratings and qualitative observations; it does not contain captured API payloads or measured AI-accuracy data.
 
+### One live assistant-handler sample
+
+- **Run date:** December 16, 2026
+- **Method:** One direct invocation of the local assistant handler using the configured Gemini service; no Vercel deployment or public website was accessed.
+- **Prompt:** “What bookkeeping support does the website describe?”
+- **Handler status:** 200
+- **Returned fields:** `language: "en"`; `escalate: false`
+- **Observed answer:** “Awesome Accounting Services provides day-to-day financial record-keeping, ledger maintenance, account reconciliations, transaction logging, accounts payable and receivable tracking, and general-ledger support. This helps keep books organized and strengthens financial visibility for informed business decisions.”
+
+This single response confirms that one configured request returned a structured answer. It is not a quality/accuracy benchmark, does not verify the authorized-period staging deployment, and does not establish that all Gemini responses are correct. The prompt was generic and contained no respondent or client information.
+
 ## Identified errors and technical limitations
 
 - One respondent mentioned minor issues but gave no details, steps, or affected component; no reproducible defect can be identified from that statement.
 - No major error was described in the remaining feedback.
 - The survey has a small sample of four and contains at least one potentially off-scope evaluator response; it is not representative statistical proof.
 - Automated tests use mocks for external integrations and do not establish live service availability.
-- Performance and security tests were not performed.
+- No user-facing performance/load test or application-level security test was performed. The dependency audit is limited to known advisories in production packages.
 
 ## Corrective actions taken
 
 No post-evaluation code correction can be linked to the unspecified “few minor issues” because the respondent did not provide details and no defect ticket or reproduction was supplied. Do not claim that a particular bug was fixed on the basis of this survey alone.
+
+Separately, a December 16 production-dependency audit found the `ws@8.22.0` advisory noted above. The system repository lockfile in the local worktree was updated to `ws@8.23.2`; the follow-up audit reported zero vulnerabilities, and the 15 automated tests and local build passed. This maintenance correction is not linked to respondent feedback and was not pushed to the GitHub system repository or deployed to Vercel; a source push is pending confirmation because the current alias targets production.
 
 The development team should log a reproducible issue if the respondent clarifies the minor issue. Existing safeguards and validations are described in [Technical Implementation](technical-implementation.md), but they are not represented as corrective actions caused by this evaluation.
 
@@ -161,6 +187,6 @@ The dated evidence supplied is inventoried above. The redacted Formspree notific
 | Test artifact | Status |
 | --- | --- |
 | `npm test` and `npm run build` output | Results are recorded above; terminal screenshots were not supplied. |
-| Representative assistant/API response | No captured response payload or verified sample answer was supplied. The documented output formats are not presented as sample responses. |
+| Representative assistant/API response | One live local assistant-handler response is recorded above and in [C. Technological Enhancement Documentation](c-technological-enhancement-documentation.md); no broader response-quality evaluation was performed. |
 | Voice interaction, gallery-filter result, and assistant contact-routing screenshots | No dated, reviewable captures were supplied. The raw videos are listed above but were not content-reviewed and are not included in the public repository. |
-| Load/performance benchmark and security scan | Not performed; no pass result is claimed. |
+| User-facing load/performance benchmark and application-level security testing | Not performed; no pass result is claimed. The limited production dependency audit is recorded above. |

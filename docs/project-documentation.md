@@ -75,7 +75,7 @@ These are the proposal's intended alignments, not measured impact claims.
 - Gemini and SendGrid are external services; their availability and configured credentials are required for their corresponding features.
 - Browser speech recognition and speech synthesis depend on browser support and user permission.
 - The proposal calls for Next.js/React and Node.js/Express, while the current source uses static HTML/CSS/JavaScript and Vercel serverless Node.js handlers. This variance requires group/instructor confirmation if those frameworks are mandatory.
-- Testing results and deployment records are deferred until the group supplies the requested Google Form information.
+- Testing and deployment records are documented in [D](d-actual-system-testing-records.md) and [E](e-deployment-records.md). The current Vercel production target postdates the authorized test window, and the historical deployment used for testing still needs confirmation.
 
 ## Source of truth
 

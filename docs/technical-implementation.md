@@ -53,7 +53,7 @@ Database implementation is **Not applicable (N/A)** for the current system. See 
 
 ## Setup, testing, and deployment documentation scope
 
-This file documents implementation only. The group requested that testing procedures/results and deployment records be prepared later from its Google Form information; they are not included or inferred here.
+This file documents implementation only. Testing procedures and results are recorded in [D. Actual System Testing Records](d-actual-system-testing-records.md), and deployment evidence and outstanding environment questions are recorded in [E. Deployment Records](e-deployment-records.md). The local automated results do not imply successful live external-service integration, load testing, or application security testing.
 
 ## Source references
 

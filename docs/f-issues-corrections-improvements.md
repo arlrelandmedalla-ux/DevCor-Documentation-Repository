@@ -2,13 +2,14 @@
 
 ## Evidence basis
 
-This record is based on the four anonymized responses in the supplied evaluation CSV, the proposal-defense scope, and the current source implementation. The CSV is retained unchanged outside this repository; names and organization fields are not reproduced here. A respondent mentioned unspecified minor issues, but no reproduction steps or affected feature were supplied.
+This record is based on the four anonymized responses in the supplied evaluation CSV, the proposal-defense scope, the current source implementation, read-only Vercel metadata, and the December 16 production-dependency audit. The CSV is retained unchanged outside this repository; names and organization fields are not reproduced here. A respondent mentioned unspecified minor issues, but no reproduction steps or affected feature were supplied.
 
 ## Software and database problems encountered
 
 | Issue | Evidence/status | Action |
 | --- | --- | --- |
 | Unspecified minor issues | One respondent reported a few minor issues without describing them. Other respondents reported no problem or no major error. | No reproducible bug can be confirmed. Ask for details and create an issue with steps, expected behavior, actual behavior, and environment before changing code. |
+| Unsupported gallery filename | The test run logged `2026/16,7_1.jpg` as an unsupported filename; the sync test confirms it is preserved but excluded from valid dated gallery media. | Confirm the intended date/name with the gallery owner before renaming; do not infer a corrected date from the filename. |
 | Database problem | No database is implemented or used by the current system. | **Not applicable (N/A).** No database issue, schema, or database correction is recorded. |
 | Potentially unrelated evaluator observations | One response discussed e-commerce, appointments, installation schedules, missed appointments, and payment options. These do not match the approved accounting portal scope. | Preserve as submitted feedback, mark as potentially out of scope, and clarify with the evaluator before treating it as a product defect or requirement. |
 
@@ -18,6 +19,7 @@ This record is based on the four anonymized responses in the supplied evaluation
 | --- | --- | --- |
 | Authorization version discrepancy | An earlier letter copy listed Dec 2–8; the latest signed final copy explicitly authorizes Dec 2–9. | Resolved in this report using the latest final letter. Treat the earlier copy as superseded; December 9 is within the final authorized period. |
 | Contact-provider mismatch | The Dec 4 email-notification screenshot is branded Formspree, while the current source handler uses SendGrid. | Confirm which provider was configured on the staging deployment and whether the application changed providers after testing. Do not claim the screenshot demonstrates a successful SendGrid integration. |
+| Vercel environment/date discrepancy | The signed letter marks the supplied alias as staging/test for Dec 2–9. A read-only check on Dec 16 found its current target is a READY production deployment created Dec 15 at 00:40:44 (+08:00), with 14,218 ms reported time-to-ready; no deployment-list entry for Dec 2–9 was returned. | Recorded without making a deployment or site request. Confirm which deployment was actually used during authorized testing and why the alias currently points to production. Do not treat the Dec 15 record as evidence of authorized-period testing. |
 
 ## Integration and compatibility issues
 
@@ -30,7 +32,7 @@ This record is based on the four anonymized responses in the supplied evaluation
 ## Performance and security concerns
 
 - No quantitative load test, response-time benchmark, or scalability result was provided. The positive performance survey mean is user perception, not measured system performance.
-- No penetration test, vulnerability scan, or independent security audit result was provided. The positive security/privacy ratings are not a technical security certification.
+- No penetration test, application-level vulnerability scan, or independent security audit result was provided. The positive security/privacy ratings are not a technical security certification. A limited production-dependency audit was run; its finding and correction are recorded below.
 - The current source sends contact inquiries through SendGrid and does not persist them in an application database. The Dec 4 staging screenshot instead shows a Formspree-branded notification; confirm deployment configuration and review provider privacy settings with the project owner.
 - The Gemini API key, SendGrid key, and optional Blob token must remain server-side and out of Git.
 - The gallery-caption endpoint's in-memory request limit is per running process and is not shared across serverless instances. This is an implementation limitation to consider if abuse prevention needs stronger guarantees.
@@ -39,6 +41,8 @@ This record is based on the four anonymized responses in the supplied evaluation
 ## Corrective actions taken
 
 No specific correction was documented as a response to the four survey submissions. In particular, the single report of “few minor issues” is not actionable without details, and the respondent did not identify a confirmed failure.
+
+On December 16, 2026, `npm audit --omit=dev` identified high-severity advisory [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr) in transitive production dependency `ws@8.22.0`. The local system-repository lockfile was updated to `ws@8.23.2` using the compatible npm fix. The follow-up audit reported zero vulnerabilities; `npm test` passed 15/15 tests and `npm run build` completed successfully. This source-level dependency correction is not tied to survey feedback, is not a full application security test, and has not been pushed or deployed; source publication is pending confirmation because the current Vercel alias targets production.
 
 The following enhancements are present in the current implementation relative to the proposal's described static/manual baseline:
 
@@ -71,5 +75,8 @@ Recommendations not implemented are not represented as rejected by the group; no
 | F-03 | Potentially out-of-scope e-commerce/appointment/payment feedback | To be assessed with owner | Needs scope decision | Confirmation from evaluator and project owner |
 | F-04 | Authorization copies had different end dates: Dec 8 in the earlier copy and Dec 9 in the final copy | N/A | Resolved using final copy | Latest signed letter authorizes Dec 2–9, 2026 |
 | F-05 | Staging contact-notification screenshot shows Formspree, while current source uses SendGrid | To be assessed | Needs confirmation | Identify the provider used by the tested deployment and whether/when it changed |
+| F-06 | Current Vercel alias target is production and postdates the authorized testing period, despite the letter marking the URL staging/test | To be assessed | Needs project-owner confirmation | Identify the deployment used for Dec 2–9 testing and reconcile the environment label |
+| F-07 | High-severity advisory in transitive `ws@8.22.0` production dependency | Local correction; publication pending | Corrected in local worktree; not pushed or deployed | Local lockfile selects `ws@8.23.2`; follow-up production audit reports zero vulnerabilities; confirm safe source publication |
+| F-08 | Gallery asset filename `2026/16,7_1.jpg` does not match the supported dated filename format | To be assessed | Needs gallery-owner clarification | Confirm intended date/name before renaming; synchronization currently preserves but excludes it from valid gallery media |
 
 Keep unresolved software issues open until there is evidence of a correction and corresponding retest. F-04 is an authorization-document version discrepancy, resolved by using the final signed copy; it is not a software fix.

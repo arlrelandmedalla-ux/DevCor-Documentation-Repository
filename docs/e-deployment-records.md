@@ -23,7 +23,11 @@ The signed client authorization letter states:
 
 See the [public authorization record](evidence/authorization/final-testing-authorization-record.md). The signed original is not included because it contains signatures and a personal address; keep the original in access-controlled group records.
 
-The original production deployment date and duration are **not provided**. The December 16 local build is not a deployment record.
+### Vercel metadata check (December 16, 2026)
+
+A read-only Vercel CLI inspection of the URL above resolved its current alias to [`awesome-main-4-hnalexy7b-rai-6cf3.vercel.app`](https://awesome-main-4-hnalexy7b-rai-6cf3.vercel.app/). Vercel reported the deployment as **READY**, with target **production**, created **December 15, 2026 at 00:40:44 (+08:00)**, and a reported **14,218 ms time-to-ready**. This is deployment-readiness time, not a user-facing response-time or load-test result.
+
+This current production record postdates the authorized December 2–9 testing period. The Vercel deployment list returned no record dated within that period. Therefore, this metadata does **not** establish that the authorized activities used this production deployment, identify the build shown in the supplied media, or verify a staging deployment during the authorized window. The original/authorized-period deployment date and duration remain unverified. No site interaction or deployment was performed during this metadata check.
 
 ### Authorization version note
 
@@ -31,9 +35,9 @@ An earlier copy of the letter listed December 2–8. The latest signed final cop
 
 ## Staging system URL and operational evidence
 
-The signed letter identifies [`https://accessibility-enhanced-accounting-web-portal.vercel.app/`](https://accessibility-enhanced-accounting-web-portal.vercel.app/) and marks it as the **staging/test website**, not a live deployment. The proposal states the existing system was operational. Four evaluation respondents later reported personal use or testing in CSV responses submitted December 10–11, 2026.
+The signed letter identifies [`https://accessibility-enhanced-accounting-web-portal.vercel.app/`](https://accessibility-enhanced-accounting-web-portal.vercel.app/) and marks it as the **staging/test website**, not a live deployment. However, the current alias resolved to a Vercel deployment whose target is **production** and whose creation date is after the authorized window; reconcile this environment discrepancy with the project owner before claiming the current production deployment was the authorized test environment. The proposal states the existing system was operational. Four evaluation respondents later reported personal use or testing in CSV responses submitted December 10–11, 2026.
 
-The supplied testing media are labeled December 2, 4, and 9; see the inventory in [D. Actual System Testing Records](d-actual-system-testing-records.md). A redacted December 4 email-notification screenshot identifies a Formspree-branded contact submission associated with the staging URL. The current source repository uses SendGrid, so the tested deployment's provider is unverified. A screen-only crop from the December 9 photo is also included; its date is within the final authorized period, but the activity shown has not been validated against a test case. These records do not establish continuous uptime, exact Vercel deployment timestamps, or which build each respondent used.
+The supplied testing media are labeled December 2, 4, and 9; see the inventory in [D. Actual System Testing Records](d-actual-system-testing-records.md). A redacted December 4 email-notification screenshot identifies a Formspree-branded contact submission associated with the staging URL. The current source repository uses SendGrid, so the tested deployment's provider is unverified. A screen-only crop from the December 9 photo is also included; its date is within the final authorized period, but the activity shown has not been validated against a test case. The supplied media and survey responses do not establish continuous uptime, the test-period deployment timestamp, or which build each respondent used.
 
 ## User and stakeholder observations
 
@@ -49,12 +53,13 @@ Only genuine screenshots/photos from the actual deployed system or Vercel deploy
 
 > **[IMAGE E-2 — Contact form notification, December 4]** ![Redacted Formspree contact notification screenshot for the staging URL](evidence/deployment/2026-12-04-contact-notification-redacted.png). The screenshot shows a Formspree-branded notification and does not establish that the current SendGrid handler was deployed.
 
-The following requested evidence was not supplied in a reviewable, publication-ready form:
+The following requested evidence still has publication or verification gaps:
 
 | Evidence item | Status |
 | --- | --- |
 | Dated assistant screen and gallery-filter result | Not available as a verified screenshot. No sample AI response or selected year/month result is claimed. |
-| Vercel deployment record with deployment timestamp/status | Not supplied; the authorized testing window is not a verified deployment date or duration. |
+| Current Vercel deployment record with timestamp/status | Retrieved read-only on Dec 16: current alias target is READY/production, created Dec 15 at 00:40:44 (+08:00), with 14,218 ms reported time-to-ready. This is outside the authorized window and does not identify its test build. |
+| Vercel deployment during the authorized Dec 2–9 period | No matching record appeared in the deployment list returned on Dec 16; the actual staging/test deployment and its duration remain unverified. |
 | Identifiable stakeholder-use photograph | The supplied December 9 photo is cropped to exclude the person. No identifiable image is published. |
 | Supplied videos | Listed in D, but not included because their contents have not been reviewed for personal/confidential information. |
 
@@ -62,8 +67,9 @@ The following requested evidence was not supplied in a reviewable, publication-r
 
 - [x] Record the staging URL and access type stated in the signed authorization letter.
 - [x] Record the authorized testing dates stated in the letter.
-- [ ] Confirm the Vercel project/deployment URL and current status.
-- [ ] Record the original deployment date, duration, and deployment identifier from Vercel.
+- [x] Record the current Vercel alias target, status, timestamp, and reported time-to-ready.
+- [ ] Confirm with the project owner why the signed letter marks the alias as staging/test while its current target is production.
+- [ ] Identify the deployment actually used during Dec 2–9, if retained, and verify its date/status/duration.
 - [x] Verify that the final signed authorization includes December 9; the earlier Dec 2–8 copy is superseded.
 - [x] Record Vercel as the hosting platform; no separate deployment partner was identified in the supplied evidence.
 - [x] Add redacted/cropped dated operational image evidence without respondent contact details or an identifiable tester.
