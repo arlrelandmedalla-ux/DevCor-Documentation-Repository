@@ -49,6 +49,21 @@ npm run build
 
 The build synchronizes source gallery media, generates the gallery manifest, and stages the Vercel static output.
 
+## Dated client testing evidence supplied
+
+The following files were supplied as testing documentation. The originals remain in the group's access-controlled records. A redacted December 4 screenshot and a screen-only crop of the December 9 photo are included below; the December 4 respondent name, email, and message are masked, and the person in the December 9 photo is excluded. The videos have not been reviewed for personal or confidential content, and the authorization letter contains a signature and address, so neither is copied here. Confirm any required consent before public release.
+
+| Evidence label | Date supplied | Original file | Notes |
+| --- | --- | --- | --- |
+| D-E1 | December 2, 2026 | `e1f3ad8a-0abc-4e38-9317-7e2ebe4a100b.mp4` | Video supplied by the group; contents not independently reviewed. |
+| D-E2 | December 2, 2026 | `f1b8767e-c787-41d6-a205-b6cbc8a548ec.mp4` | Video supplied by the group; contents not independently reviewed. |
+| D-E3 | December 4, 2026 | `image-1797352467380.jpeg` | Formspree submission notification visible for the staging URL; see [redacted image](evidence/deployment/2026-12-04-contact-notification-redacted.png). This documents a notification screenshot, not a SendGrid integration test. |
+| D-E4 | December 4, 2026 | `ea41d4bb-a138-4b6f-8f40-32d91fe07b09.mp4` | Video supplied by the group; contents not independently reviewed. |
+| D-E5 | December 9, 2026 | `7f0d1d88-c5e9-4904-b9c9-e787f3a16745.jpg` | Person is excluded from the included [screen-only crop](evidence/deployment/2026-12-09-portal-screen-crop.png). The date is within the final authorized period; the specific activity shown is not independently validated. |
+| D-E6 | December 9, 2026 | `b4d0039a-3fa1-4cde-abb1-a3f3c55bb8b4.mp4` | Video supplied by the group; its date is within the final authorized period, but its contents have not been independently reviewed. |
+
+These are source-file labels, not claims about the exact actions shown in each video. Match the contents to the test steps before adding captions or calling a clip proof of a specific function.
+
 ## Functional and stakeholder evaluation results
 
 ### Aggregate Likert scores
@@ -139,3 +154,22 @@ No post-evaluation code correction can be linked to the unspecified “few minor
 
 The development team should log a reproducible issue if the respondent clarifies the minor issue. Existing safeguards and validations are described in [Technical Implementation](technical-implementation.md), but they are not represented as corrective actions caused by this evaluation.
 
+## Image evidence insertion labels
+
+Replace each placeholder with an actual, dated screenshot. Do not use mockups as test evidence; redact API keys, personal information, and private messages before inserting captures.
+
+> **[IMAGE D-1 — Automated test evidence]** Insert a screenshot of the terminal showing `npm test` and all 15 tests passing. Suggested filename: `docs/evidence/testing/npm-test-2026-12-16.png`.
+
+> **[IMAGE D-2 — Build evidence]** Insert a screenshot of `npm run build` completing and reporting the generated gallery manifest. Suggested filename: `docs/evidence/testing/npm-build-2026-12-16.png`.
+
+> **[IMAGE D-3 — Assistant functional check]** Insert a dated browser screenshot showing a sample English or Tagalog service question and its response. Remove personal/sensitive query content.
+
+> **[IMAGE D-4 — Voice interaction check]** Insert a dated browser screenshot or approved photo documenting speech input/playback. Include the browser/device used and note if audio itself cannot be captured in a still image.
+
+> **[IMAGE D-5 — Gallery filter check]** Insert a dated browser screenshot showing the selected year/month and the resulting gallery items.
+
+> **[IMAGE D-6 — Contact routing check]** Insert a dated screenshot showing the assistant's human-contact link or contact options. Do not expose personal inquiry messages.
+
+> **[IMAGE D-7 — Client authorization]** Keep the original signed letter in approved access-controlled project storage. If a copy is required in a public repository, prepare a genuinely redacted copy that removes the signer's signature, personal contact/address details, and any confidential access credentials while retaining the authorization dates and staging/live selection.
+
+> **[IMAGE D-E3 — Redacted contact notification]** ![Redacted December 4 Formspree notification screenshot](evidence/deployment/2026-12-04-contact-notification-redacted.png)
