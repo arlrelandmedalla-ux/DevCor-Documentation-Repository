@@ -1,0 +1,113 @@
+# D. Actual System Testing Records
+
+## Evidence sources and scope
+
+This section combines:
+
+1. The group's supplied **Integrated System Evaluation and Stakeholder Feedback Form** and its CSV export (four submitted responses dated December 10–11, 2026).
+2. The signed client authorization letter for staging-site testing and the testing photos/videos supplied for December 2, 4, and 9, 2026.
+3. The system repository's automated test suite and build command run from the project workspace on December 16, 2026.
+
+The CSV contains respondent names and organization information. This report does not reproduce those direct identifiers. The original CSV is left unchanged outside this documentation repository; the statistics below are an aggregate summary. Preserve the submitted evaluation export as the group's official source record.
+
+The CSV export labels the ten SE2-specific technical evaluation questions under a “G. Overall Satisfaction and Acceptance” heading. The supplied DOCX form identifies these as the SE2 technical-evaluation items. The summary below follows the DOCX section meaning; the source CSV was not edited.
+
+The latest signed authorization letter supplied is dated November 27, 2026 and grants use of the staging/test website for **December 2–9, 2026**. It is signed on December 9, 2026. An earlier copy listed December 2–8; this report uses the later final copy, which explicitly includes December 9.
+
+## Testing procedures
+
+### Stakeholder evaluation procedure
+
+- Client authorization identifies the site as a **staging/test website**, not a live web deployment, and authorizes remote testing by the organization and designated staff during the stated period.
+- The letter describes remote navigation, user acceptance testing against actual workflows, and collection of observations, technical issues, evaluation feedback, and screenshots/photos.
+- Respondents selected their relationship to the system and whether they personally used or tested it.
+- They rated 30 general system statements and 10 SE2-specific technical statements on the form's 5-to-1 Likert scale, with N/A available.
+- They answered open-ended questions about limitations addressed, useful features, difficulties, errors, improvements, recommendations, satisfaction, and acceptance.
+- Four submitted responses were received between December 10 and December 11, 2026. All four indicated personal use or feature testing.
+- Respondent roles represented in the export: one client/system owner, one IT/technical evaluator, one actual system user, and one intended user. Expected-use frequency: one daily and three several times a week.
+- No respondent names are included in this report.
+
+These are stakeholder/user evaluation records, not a controlled, independently observed test protocol. Likert scores represent respondent perceptions and must not be presented as objective performance or security measurements.
+
+### Automated software test procedure
+
+From the system repository root, run:
+
+```sh
+npm test
+```
+
+The command runs the Node.js test runner against the assistant-context, gallery Blob-store, page-navigation, and gallery-media synchronization tests. External Gemini and Vercel Blob calls in the test suite are mocked/stubbed; this is not a live-provider integration test.
+
+### Build procedure
+
+From the system repository root, run:
+
+```sh
+npm run build
+```
+
+The build synchronizes source gallery media, generates the gallery manifest, and stages the Vercel static output.
+
+## Functional and stakeholder evaluation results
+
+### Aggregate Likert scores
+
+Scores below are arithmetic means of numeric responses in each form section. N/A responses, if present, would be excluded; all four respondents supplied numeric ratings for these items. Results are descriptive only because the sample contains four respondents.
+
+| Evaluation section | Rated items | Numeric ratings | Mean (1–5) | Counts: 5 / 4 / 3 / 2 / 1 |
+| --- | ---: | ---: | ---: | --- |
+| Functional suitability | 5 | 20 | 4.65 | 13 / 7 / 0 / 0 / 0 |
+| Usability and user experience | 5 | 20 | 5.00 | 20 / 0 / 0 / 0 / 0 |
+| Performance and efficiency | 4 | 16 | 4.94 | 15 / 1 / 0 / 0 / 0 |
+| Reliability and availability | 4 | 16 | 4.81 | 13 / 3 / 0 / 0 / 0 |
+| Security and data privacy | 4 | 16 | 4.88 | 14 / 2 / 0 / 0 / 0 |
+| Technological effectiveness and innovation | 4 | 16 | 4.81 | 13 / 3 / 0 / 0 / 0 |
+| Overall satisfaction and acceptance | 4 | 16 | 4.94 | 15 / 1 / 0 / 0 / 0 |
+| SE2 technical evaluation | 10 | 40 | 4.92 | 37 / 3 / 0 / 0 / 0 |
+| **Total** | **40** | **160** | **4.88** | **140 / 20 / 0 / 0 / 0** |
+
+### Overall form outcomes
+
+- Overall rating: **Excellent** — 3 respondents; **Very Good** — 1 respondent.
+- Recommendation: all 4 selected **Accept the system for actual use**.
+- Willing to use or recommend the system in the future: **Yes**, all 4.
+- Willing to participate in a follow-up evaluation: **Yes**, all 4.
+
+### Open-ended feedback summary
+
+- Respondents identified the ask-a-question/automated-response feature, service and company inquiries, and easier information access as useful.
+- Three respondents reported no problems or errors, or no major errors. One mentioned “few minor issues” without specifying reproducible steps or affected features.
+- Suggestions included a more Siri-like voice interaction, a simpler design, and additional features. These are recommendations, not confirmed defects.
+- One technical-evaluator response discussed e-commerce, appointments, installation schedules, and payment options. Those topics do not match this accounting inquiry portal's approved scope; record them transparently as potentially out-of-scope feedback and seek clarification rather than treating them as confirmed system defects.
+
+## Automated test results
+
+**Run date:** December 16, 2026  
+**Command:** `npm test`  
+**Result:** **15 tests passed; 0 failed.**
+
+Coverage in the executed suite:
+
+- Assistant request context includes curated company facts and current published page content.
+- Gallery Blob-store behavior, including manifest publishing order, reuse of unchanged media, local manifest reads, and live-manifest reads (using test doubles).
+- Page navigation scroll behavior on navigation, reload, and history return.
+- Gallery synchronization for valid media, unsupported filenames, additions, renames, and deletions.
+
+These tests verify selected code behavior; they do not prove every browser workflow or live external service works in production.
+
+## Integration, performance, and security testing
+
+| Test type | Result/evidence |
+| --- | --- |
+| Automated code-level integration behavior | Some handler/helper boundaries are exercised with mocked Gemini/Blob behavior. No live Gemini, SendGrid, or Blob end-to-end integration test was run. The Dec 4 notification screenshot is branded Formspree, while current source uses SendGrid; confirm the staging configuration/provider history. |
+| Manual browser/UAT evidence | Dated photos/videos were supplied for Dec 2, Dec 4, and Dec 9. Their contents have not been validated against individual test cases. The final signed letter authorizes Dec 2–9; the earlier copy listing Dec 2–8 is superseded. |
+
+## Build result and generated output
+
+**Run date:** December 16, 2026  
+**Command:** `npm run build`  
+**Result:** Build completed successfully, generated a gallery manifest with **4 media items**, and prepared the root `public/` deployment output.
+
+This is a local build result, not evidence of a new production deployment.
+
