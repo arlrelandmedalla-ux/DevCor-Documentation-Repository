@@ -49,6 +49,8 @@ The specific editor/IDE used by the group was not established from the source re
 
 The reason for the Next.js/React/Express deviation is not stated in the supplied proposal and needs confirmation from the group/instructor if the proposal technology is a mandatory deliverable.
 
+The project group reports that some additions or changes arose during implementation because of unforeseen circumstances and were not included in the proposal documents. The supplied explanation does not itemize which changes resulted from those circumstances or establish approval for any specific change; it does not by itself explain the framework deviation above.
+
 ## Database design and structure
 
 **Not applicable (N/A).** No database is implemented; there are no database tables, schemas, migrations, ORM models, or connection configuration. Contact inquiries are sent by email, and gallery content is handled through source assets/manifests and optional object storage.
