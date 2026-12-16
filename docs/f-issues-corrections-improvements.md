@@ -30,7 +30,7 @@ This record is based on the four anonymized responses in the supplied evaluation
 
 ## Performance and security concerns
 
-- No quantitative load test, response-time benchmark, or scalability result was provided. The positive performance survey mean is user perception, not measured system performance.
+- No quantitative load test, response-time benchmark, or scalability result was provided. The evaluation CSV's performance-and-efficiency mean is **4.94/5**, which reflects stakeholder perception, not measured system performance.
 - No penetration test, application-level vulnerability scan, or independent security audit result was provided. The positive security/privacy ratings are not a technical security certification. A limited production-dependency audit was run; its finding and correction are recorded below.
 - The current source sends contact inquiries through SendGrid and does not persist them in an application database. The Dec 4 staging screenshot instead shows a Formspree-branded notification; confirm deployment configuration and review provider privacy settings with the project owner.
 - The Gemini API key, SendGrid key, and optional Blob token must remain server-side and out of Git.
