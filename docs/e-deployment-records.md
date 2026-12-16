@@ -25,7 +25,7 @@ See the [public authorization record](evidence/authorization/final-testing-autho
 
 ### Vercel deployment and test URL
 
-The project proponent supplied the Vercel deployment page for the **currently deployed system**: deployment `dpl_FoCtUhtfsxUd6QGR8FNvuH6YYc83`, [`awesome-main-4-hnalexy7b-rai-6cf3.vercel.app`](https://awesome-main-4-hnalexy7b-rai-6cf3.vercel.app/). Vercel shows it as **READY / Production**, from `main` commit `fb7eda4`, created December 15, 2026 at 00:40:44 (+08:00), with a reported 14,218 ms time-to-ready (rounded to 14 seconds in the dashboard). This is the current version, not the build used during the earlier test period.
+The project proponent supplied the Vercel deployment page for the **currently deployed system**: deployment `dpl_FoCtUhtfsxUd6QGR8FNvuH6YYc83`, [`awesome-main-4-hnalexy7b-rai-6cf3.vercel.app`](https://awesome-main-4-hnalexy7b-rai-6cf3.vercel.app/). Vercel shows it as **READY / Production**, from `main` commit `fb7eda4`, created December 15, 2026 at 00:40:44 (+08:00), with a reported 14,218 ms time-to-ready (rounded to 14 seconds in the dashboard). The proponent has not provided a separate deployment page for the earlier testing period. This is the current version, not the build used during the earlier test period.
 
 The signed letter authorizes testing on the staging/test website from **December 2–9, 2026** and lists [`https://accessibility-enhanced-accounting-web-portal.vercel.app/`](https://accessibility-enhanced-accounting-web-portal.vercel.app/). The project proponent reports that this is the URL used for testing. The current production deployment was created after the test period, so it does not identify which version the URL served then.
 

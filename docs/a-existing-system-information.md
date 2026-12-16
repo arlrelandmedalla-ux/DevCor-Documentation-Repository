@@ -26,6 +26,8 @@ The proposal describes the **baseline existing system** as a static promotional 
 
 The baseline provides service and firm information but does not include interactive client guidance or an automated Q&A assistant, according to the supplied proposal. The current source repository has since evolved; its actual implementation is documented separately under [B. System Implementation Information](b-system-implementation-information.md).
 
+The project proponent identified [`https://awesome-accounting.vercel.app/`](https://awesome-accounting.vercel.app/) as the client's original website. A read-only page retrieval on December 17, 2026 returned company-profile, service, and contact content. This confirms that the URL served website content on the date checked; it does not independently establish the site's operational status at the earlier baseline or testing dates. The proposal's description remains the source for that historical baseline.
+
 **Baseline users identified in the proposal:**
 
 - External MSME clients and prospective visitors seeking service information and contact channels.
@@ -79,9 +81,9 @@ These limitations are from the approved proposal's baseline analysis, not measur
 
 ## Evidence of the existing system's operational status
 
-The proposal states that the baseline system was **fully operational**, using manual client inquiry and response workflows. The system repository's GitHub About panel also displayed the deployment link [`awesome-main-4.vercel.app`](https://awesome-main-4.vercel.app).
+The proposal states that the baseline system was **fully operational**, using manual client inquiry and response workflows. The project proponent identified [`https://awesome-accounting.vercel.app/`](https://awesome-accounting.vercel.app/) as the original company website, and a read-only check on December 17, 2026 returned its company-profile page content.
 
-The proposal statement and listed URL are recorded as supplied; neither is a dated uptime check. The supplied evaluation CSV concerns the enhanced portal and does not independently establish the baseline system's prior operational status. No dated baseline uptime evidence or current uptime test is claimed here.
+The proposal statement and original URL are recorded as supplied. The December 17 page retrieval is evidence of current accessibility only, not a dated uptime record from the baseline or testing period. The supplied evaluation CSV concerns the enhanced portal and does not independently establish the baseline system's prior operational status.
 
 ## Description of the intended system enhancement
 
