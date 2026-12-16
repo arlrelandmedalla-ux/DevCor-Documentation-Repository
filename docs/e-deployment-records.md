@@ -25,11 +25,13 @@ See the [public authorization record](evidence/authorization/final-testing-autho
 
 ### Vercel deployment and test URL
 
-The project proponent supplied the Vercel deployment page for the **currently deployed system**: deployment `dpl_FoCtUhtfsxUd6QGR8FNvuH6YYc83`, [`awesome-main-4-hnalexy7b-rai-6cf3.vercel.app`](https://awesome-main-4-hnalexy7b-rai-6cf3.vercel.app/). Vercel shows it as **READY / Production**, from `main` commit `fb7eda4`, created December 15, 2026 at 00:40:44 (+08:00), with a reported 14,218 ms time-to-ready (rounded to 14 seconds in the dashboard). The proponent has not provided a separate deployment page for the earlier testing period. This is the current version, not the build used during the earlier test period.
+The project proponent supplied the Vercel deployment page for the **currently deployed system**: deployment `dpl_FoCtUhtfsxUd6QGR8FNvuH6YYc83`, [`awesome-main-4-hnalexy7b-rai-6cf3.vercel.app`](https://awesome-main-4-hnalexy7b-rai-6cf3.vercel.app/). Vercel shows it as **READY / Production**, from `main` commit `fb7eda4`, created December 15, 2026 at 00:40:44 (+08:00), with a reported 14,218 ms time-to-ready (rounded to 14 seconds in the dashboard). This is the current version and postdates the authorized testing period.
 
-The signed letter authorizes testing on the staging/test website from **December 2–9, 2026** and lists [`https://accessibility-enhanced-accounting-web-portal.vercel.app/`](https://accessibility-enhanced-accounting-web-portal.vercel.app/). The project proponent reports that this is the URL used for testing. The current production deployment was created after the test period, so it does not identify which version the URL served then.
+The signed letter authorizes testing on the staging/test website from **December 2–9, 2026** and lists [`https://accessibility-enhanced-accounting-web-portal.vercel.app/`](https://accessibility-enhanced-accounting-web-portal.vercel.app/). The project proponent reports that this is the URL used for testing.
 
-Vercel indicates deployment retention is enabled, and no deployment record for December 2–9 was found in the available history. Older records may have been removed; therefore, the historical build and its deployment duration cannot be verified from the current Vercel history. This does not mean the reported testing URL was wrong or that no test deployment existed. The dashboard was inspected read-only; no site test or deployment was performed.
+The closest retained Vercel deployment before the test period is [`awesome-main-4-j8ski4y7e-rai-6cf3.vercel.app`](https://awesome-main-4-j8ski4y7e-rai-6cf3.vercel.app/), deployment `dpl_4spLYMqhpWat7fz6ATSiFFNF4YZi`. It was **READY / Production**, created **November 28, 2026 at 03:10:31 (+08:00)**, with a reported **13,655 ms time-to-ready** (about 14 seconds). The Vercel deployment history associates it with the `main` commit [`448002f`](https://github.com/arlrelandmedalla-ux/DevCor-SE2/commit/448002f0ed680003fa25013aae350469953a962a), “Reset website scroll on open”; its alias list includes the test URL.
+
+This is the best-matching retained deployment record before testing, but it does not provide a timestamped alias history proving that the test URL pointed to this deployment for every day of Dec 2–9. It is labeled **Production** in Vercel, whereas the signed letter labels the URL **Staging / Test Website** and leaves **Live Web Deployment** unchecked. Therefore, the exact deployment environment used during testing cannot be conclusively verified from the available records. Vercel retention is enabled, and no deployment record dated Dec 2–9 is visible; older or reassigned deployment records may no longer be available. The dashboard/CLI checks were read-only; no site test or deployment was performed.
 
 The December 9 evidence date falls within the authorized period, but the activity shown in the photo/video has not been independently matched to a test case.
 
@@ -58,9 +60,10 @@ The following requested evidence still has publication or verification gaps:
 | Evidence item | Status |
 | --- | --- |
 | Dated assistant screen and gallery-filter result | No screenshot from the authorized test period is available. One live local assistant response is documented in D/C, but no dated test-period assistant screen or selected year/month result is claimed. |
-| Current Vercel deployment record with timestamp/status | Retrieved read-only on Dec 16: current alias target is READY/production, created Dec 15 at 00:40:44 (+08:00), with 14,218 ms reported time-to-ready. This is outside the authorized window and does not identify its test build. |
+| Current Vercel deployment record with timestamp/status | Retrieved read-only on Dec 16: current alias target is READY/production, created Dec 15 at 00:40:44 (+08:00), with 14,218 ms reported time-to-ready. This is outside the authorized window. |
 | URL used during the authorized Dec 2–9 period | The project proponent reported that the URL from the signed letter was used. The specific historical deployment ID/build/environment is not confirmed. |
-| Historical deployment for Dec 2–9 testing | No record for those dates was found in the available history. Vercel retention is enabled, so the specific test build and its duration remain unverified. |
+| Closest retained pre-test deployment | READY/Production deployment from Nov 28, commit `448002f`, with the testing URL in its alias list. The record does not prove the alias remained assigned throughout Dec 2–9; the letter and Vercel environment labels differ. |
+| Deployment specifically dated Dec 2–9 | No record for those dates was found in the available history. Vercel retention is enabled, so the exact test deployment/duration and alias assignment timeline remain unverified. |
 | Identifiable stakeholder-use photograph | The supplied December 9 photo is cropped to exclude the person. No identifiable image is published. |
 | Supplied videos | Listed in D, but not included because their contents have not been reviewed for personal/confidential information. |
 
@@ -70,7 +73,7 @@ The following requested evidence still has publication or verification gaps:
 - [x] Record the authorized testing dates stated in the letter.
 - [x] Record the current Vercel alias target, status, timestamp, and reported time-to-ready.
 - [x] Record the project proponent's report of the URL used during testing.
-- [ ] Confirm with the project owner which deployment/build and environment target that URL resolved to during Dec 2–9.
+- [ ] Confirm with the project owner whether the Nov 28 Production deployment was the version used via the authorized test URL and reconcile the Production/Staging labels.
 - [x] Record the signed authorization's December 2–9 testing period.
 - [x] Record Vercel as the hosting platform; no separate deployment partner was identified in the supplied evidence.
 - [x] Add redacted/cropped dated operational image evidence without respondent contact details or an identifiable tester.

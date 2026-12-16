@@ -2,7 +2,7 @@
 
 ## Evidence basis
 
-This record is based on the four anonymized responses in the supplied evaluation CSV, the proposal-defense scope, the current source implementation, read-only Vercel metadata, and the December 16 production-dependency audit. The CSV is retained unchanged outside this repository; names and organization fields are not reproduced here. A respondent mentioned unspecified minor issues, but no reproduction steps or affected feature were supplied.
+This record is based on the four anonymized responses in the supplied evaluation CSV, the proposal-defense scope, the current source implementation, read-only Vercel metadata, and the December 16 production-dependency audit. The CSV is retained unchanged outside this repository; names and organization fields are not reproduced here. No separate issue/incident report was supplied by the client. One survey respondent mentioned unspecified minor issues, but no reproduction steps or affected feature were supplied.
 
 ## Software and database problems encountered
 
@@ -18,7 +18,7 @@ This record is based on the four anonymized responses in the supplied evaluation
 | Issue | Evidence/status | Action |
 | --- | --- | --- |
 | Contact-provider mismatch | The Dec 4 email-notification screenshot is branded Formspree, while the current source handler uses SendGrid. | Confirm which provider was configured on the staging deployment and whether the application changed providers after testing. Do not claim the screenshot demonstrates a successful SendGrid integration. |
-| Historical Vercel deployment/environment is unverified | The project proponent supplied current production deployment `dpl_FoCtUhtfsxUd6QGR8FNvuH6YYc83`: READY, created Dec 15 at 00:40:44 (+08:00), from `main` commit `fb7eda4`. They also reported using the alias named in the letter for testing. The current deployment postdates testing; retention is enabled, so older records may have been deleted. | The current deployed version and reported testing URL are recorded. Confirm which earlier deployment/build and environment target the alias resolved to during Dec 2–9. Do not infer from retained-history gaps that no test deployment existed. |
+| Vercel environment/alias history is incomplete | The project proponent reported using the letter's URL. Vercel metadata shows a READY Production deployment created Nov 28, commit `448002f`, whose alias list includes that URL. The letter labels it Staging/Test and leaves Live Web Deployment unchecked. No record proves the alias remained assigned to that deployment during all of Dec 2–9; the current alias points to a later Dec 15 Production deployment. | Record the Nov 28 deployment as the closest retained pre-test candidate, not as a conclusively verified test environment. Confirm whether it was the build used and reconcile the Production/Staging labels. |
 
 ## Integration and compatibility issues
 
@@ -73,7 +73,7 @@ Recommendations not implemented are not represented as rejected by the group; no
 | F-02 | Proposal technology stack differs from current implementation | To be assessed with instructor | Needs confirmation | Instructor/group decision on whether the stack variance is accepted or implementation must change |
 | F-03 | Potentially out-of-scope e-commerce/appointment/payment feedback | To be assessed with owner | Needs scope decision | Confirmation from evaluator and project owner |
 | F-04 | Staging contact-notification screenshot shows Formspree, while current source uses SendGrid | To be assessed | Needs confirmation | Identify the provider used by the tested deployment and whether/when it changed |
-| F-05 | Historical deployment/build behind the reported testing URL is unverified; the current alias points to a later production deployment | To be assessed | URL reported; historical target needs project-owner confirmation | Identify which Vercel deployment/build and environment the URL resolved to during Dec 2–9 |
+| F-05 | Historical alias assignment and environment for the testing URL are not conclusively established | To be assessed | Nov 28 Production deployment is the closest retained candidate; project-owner confirmation needed | Confirm whether commit `448002f` was the version tested and reconcile Vercel Production status with the letter's Staging/Test authorization |
 | F-06 | High-severity advisory in transitive `ws@8.22.0` production dependency | Local correction; publication pending | Corrected in local worktree; not pushed or deployed | Local lockfile selects `ws@8.23.2`; follow-up production audit reports zero vulnerabilities; confirm safe source publication |
 | F-07 | Gallery asset filename `2026/16,7_1.jpg` does not match the supported dated filename format | To be assessed | Needs gallery-owner clarification | Confirm intended date/name before renaming; synchronization currently preserves but excludes it from valid gallery media |
 

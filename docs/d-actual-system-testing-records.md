@@ -7,8 +7,8 @@ This section combines:
 1. The group's supplied **Integrated System Evaluation and Stakeholder Feedback Form** and its CSV export (four submitted responses dated December 10–11, 2026).
 2. The signed client authorization letter for staging-site testing and the testing photos/videos supplied for December 2, 4, and 9, 2026.
 3. The system repository's automated test suite, build command, and production-dependency audit run from the project workspace on December 16, 2026.
-4. The project proponent's Vercel deployment-detail link and read-only dashboard/CLI metadata inspected on December 16, 2026. These identify the current production deployment; deployment retention is enabled, so the available history does not identify which deployment was used during the authorized testing period.
-5. Project-proponent report on December 16, 2026 that the testing URL was `https://accessibility-enhanced-accounting-web-portal.vercel.app/`, the same URL named in the authorization letter. The historical deployment ID/build was not supplied.
+4. The project proponent's Vercel deployment-detail link and read-only dashboard/CLI metadata inspected on December 16–17, 2026. The retained history includes a READY Production deployment from November 28, before testing, whose alias list includes the test URL; the records do not show whether that alias remained assigned to it for every day of the authorized period.
+5. Project-proponent report on December 16, 2026 that the testing URL was `https://accessibility-enhanced-accounting-web-portal.vercel.app/`, the same URL named in the authorization letter.
 
 The CSV contains respondent names and organization information. This report does not reproduce those direct identifiers. The original CSV is left unchanged outside this documentation repository; the statistics below are an aggregate summary. Preserve the submitted evaluation export as the group's official source record.
 
@@ -20,8 +20,8 @@ The signed authorization letter is dated November 27, 2026 and grants use of the
 
 ### Stakeholder evaluation procedure
 
-- Client authorization identifies the site as a **staging/test website**, not a live web deployment, and authorizes remote testing by the organization and designated staff during the stated period.
-- The project proponent reported that the URL used was `https://accessibility-enhanced-accounting-web-portal.vercel.app/`; this confirms the reported domain, not the historical Vercel deployment ID or environment target.
+- The authorization letter labels `https://accessibility-enhanced-accounting-web-portal.vercel.app/` as a **staging/test website** and authorizes remote testing during the stated period; the project proponent reports this is the URL the client used.
+- Vercel metadata shows the closest retained pre-test deployment was READY / **Production**, created November 28, and its alias list includes that URL. Available records do not prove which target the alias resolved to on each testing date. This production-versus-staging label discrepancy is documented in [E. Deployment Records](e-deployment-records.md).
 - The letter describes remote navigation, user acceptance testing against actual workflows, and collection of observations, technical issues, evaluation feedback, and screenshots/photos.
 - Respondents selected their relationship to the system and whether they personally used or tested it.
 - They rated 30 general system statements and 10 SE2-specific technical statements on the form's 5-to-1 Likert scale, with N/A available.
@@ -169,6 +169,8 @@ This single response confirms that one configured request returned a structured 
 ## Identified errors and technical limitations
 
 - One respondent mentioned minor issues but gave no details, steps, or affected component; no reproducible defect can be identified from that statement.
+- No separate client issue/incident report was supplied. The evaluation CSV contains one unspecified “few minor issues” comment, but no details sufficient to reproduce or verify a defect.
+- No separate issue/incident report from the client was supplied. The only issue-like feedback in the evaluation CSV is the one unspecified “few minor issues” comment noted above.
 - No major error was described in the remaining feedback.
 - The survey has a small sample of four and contains at least one potentially off-scope evaluator response; it is not representative statistical proof.
 - Automated tests use mocks for external integrations and do not establish live service availability.
