@@ -73,7 +73,7 @@ The following files were supplied as testing documentation. The originals are no
 | D-E3 | December 4, 2026 | `5c823710-cfb6-451f-a9f1-8a70317406ca.jpg` | Formspree submission notification visible for the staging URL; the same image was also shared as `image-1797352467380.jpeg`. See [redacted image](evidence/deployment/2026-12-04-contact-notification-redacted.png). This documents a notification screenshot, not a SendGrid integration test. |
 | D-E4 | December 4, 2026 | `ea41d4bb-a138-4b6f-8f40-32d91fe07b09.mp4` | Video supplied by the group; contents not independently reviewed. |
 | D-E5 | December 9, 2026 | `7f0d1d88-c5e9-4904-b9c9-e787f3a16745.jpg` | Person is excluded from the included [screen-only crop](evidence/deployment/2026-12-09-portal-screen-crop.png). The date is within the final authorized period; the specific activity shown is not independently validated. |
-| D-E6 | December 9, 2026 | `b4d0039a-3fa1-4cde-abb1-a3f3c55bb8b4.mp4` | Video supplied by the group; its date is within the final authorized period, but its contents have not been independently reviewed. |
+| D-E6 | December 9, 2026 | `b4d0039a-3fa1-4cde-abb1-a3f3c55bb8b4.mp4` | The project group describes this clip as showing attempts to try the social-media links, AI assistant, and About Us gallery improvements. The file could not be opened for independent review, so this is a group-reported description, not verified evidence that each feature worked or passed a test. |
 
 These are source-file labels, not claims about the exact actions shown in each video. Match the contents to the test steps before adding captions or calling a clip proof of a specific function.
 
@@ -134,7 +134,7 @@ The run also logged an unsupported gallery filename, `2026/16,7_1.jpg`; the sync
 | Instrumented performance/load testing | No response-time benchmark, load test, latency distribution, or concurrent-user test was supplied or run. Vercel metadata for the current production deployment reported 14,218 ms to ready; this is deployment readiness time, not application response performance, and the deployment was created after the authorized test period. |
 | Production dependency audit | The first `npm audit --omit=dev` run found high-severity advisory [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr) in transitive `ws@8.22.0`. After a compatible lockfile update to `ws@8.23.2`, the repeated audit reported **0 vulnerabilities**. This only checks known package advisories in the production dependency tree. |
 | Application security testing | No penetration test, application-level vulnerability scan, or independent security audit was supplied or run. Survey security/privacy ratings are perceptions only. |
-| Manual browser/UAT evidence | Dated photos/videos were supplied for Dec 2, Dec 4, and Dec 9. Their contents have not been validated against individual test cases. The signed letter authorizes Dec 2–9. |
+| Manual browser/UAT evidence | Dated photos/videos were supplied for Dec 2, Dec 4, and Dec 9. The group describes the Dec 9 video as showing attempts with the social-media links, AI assistant, and About Us gallery; the file could not be opened for independent review, and its content has not been validated against individual test cases. The signed letter authorizes Dec 2–9. |
 
 ## Build result and generated output
 

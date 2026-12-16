@@ -39,7 +39,7 @@ The December 9 evidence date falls within the authorized period, but the activit
 
 The proposal states the original system was operational. Four evaluation respondents later reported personal use or testing in CSV responses submitted December 10–11, 2026.
 
-The supplied testing media are labeled December 2, 4, and 9; see the inventory in [D. Actual System Testing Records](d-actual-system-testing-records.md). A redacted December 4 email-notification screenshot identifies a Formspree-branded contact submission associated with the reported test URL. The current source repository uses SendGrid, so the tested deployment's provider is unverified. A screen-only crop from the December 9 photo is also included; the activity shown has not been validated against a test case. The supplied media and survey responses do not establish continuous uptime or which build each respondent used.
+The supplied testing media are labeled December 2, 4, and 9; see the inventory in [D. Actual System Testing Records](d-actual-system-testing-records.md). The project group describes the December 9 video as showing attempts to try the social-media links, AI assistant, and About Us gallery improvements. The video could not be opened for independent review, so this is a group-reported description and does not establish that each feature worked or passed a test. A redacted December 4 email-notification screenshot identifies a Formspree-branded contact submission associated with the reported test URL. The current source repository uses SendGrid, so the tested deployment's provider is unverified. A screen-only crop from the December 9 photo is also included; the activity shown has not been validated against a test case. The supplied media and survey responses do not establish continuous uptime or which build each respondent used.
 
 ## User and stakeholder observations
 
@@ -65,7 +65,7 @@ The following requested evidence still has publication or verification gaps:
 | Closest retained pre-test deployment | READY/Production deployment from Nov 28, commit `448002f`, with the testing URL in its alias list. The record does not prove the alias remained assigned throughout Dec 2–9; the letter and Vercel environment labels differ. |
 | Deployment specifically dated Dec 2–9 | No record for those dates was found in the available history. Vercel retention is enabled, so the exact test deployment/duration and alias assignment timeline remain unverified. |
 | Identifiable stakeholder-use photograph | The supplied December 9 photo is cropped to exclude the person. No identifiable image is published. |
-| Supplied videos | Listed in D, but not included because their contents have not been reviewed for personal/confidential information. |
+| Supplied videos | Listed in D and not included because their contents have not been reviewed for personal/confidential information. The project group described the Dec 9 clip's subject matter; its contents could not be independently reviewed or validated against test cases. |
 
 ## Record completion checklist
 
