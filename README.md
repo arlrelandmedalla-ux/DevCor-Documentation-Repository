@@ -25,6 +25,7 @@ The application source code is maintained in [DevCor-SE2](https://github.com/arl
 - [Technology specifications and justifications](docs/technology-specifications.md)
 - [Project overview](docs/project-documentation.md)
 - [Existing system analysis](docs/existing-system-analysis.md)
+- [Team member contributions](docs/member-contributions.md)
 
 ## Scope and evidence
 
