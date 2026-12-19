@@ -9,6 +9,7 @@ This section combines:
 3. The system repository's automated test suite, build command, and production-dependency audit run from the project workspace on December 16, 2026.
 4. The project proponent's Vercel deployment-detail link and read-only dashboard/CLI metadata inspected on December 16–17, 2026. The retained history includes a READY Production deployment from November 28, before testing, whose alias list includes the test URL; the records do not show whether that alias remained assigned to it for every day of the authorized period.
 5. Project-proponent report on December 16, 2026 that the testing URL was `https://accessibility-enhanced-accounting-web-portal.vercel.app/`, the same URL named in the authorization letter.
+6. A Vercel Deployments screenshot supplied on December 19, 2026, showing the system-repository commit `80b92d6` on `main` as **Production / Ready**, with a displayed 13-second readiness time. The screenshot does not show the deployment ID or exact creation timestamp.
 
 The CSV contains respondent names and organization information. This report does not reproduce those direct identifiers. The original CSV is left unchanged outside this documentation repository; the statistics below are an aggregate summary. Preserve the submitted evaluation export as the group's official source record.
 
@@ -142,7 +143,7 @@ The run also logged an unsupported gallery filename, `2026/16,7_1.jpg`; the sync
 - **Command:** `npm run build`
 - **Result:** Build completed successfully, generated a gallery manifest with **4 media items**, and prepared the root `public/` deployment output.
 
-This is a local build result, not evidence of a new production deployment. After the dependency lockfile update, `npm test` again passed **15 tests with 0 failures**, `npm run build` completed successfully, and `npm audit --omit=dev` reported **0 vulnerabilities**.
+The local build result by itself is not evidence of a production deployment. Separately, a Vercel Deployments screenshot supplied on December 19 shows commit `80b92d6` on `main` marked **Production / Ready** with a displayed 13-second readiness time. After the dependency lockfile update, `npm test` passed **15 tests with 0 failures**, `npm run build` completed successfully, and `npm audit --omit=dev` reported **0 vulnerabilities**.
 
 ## Actual system outputs
 
@@ -181,7 +182,7 @@ This single response confirms that one configured request returned a structured 
 
 No post-evaluation code correction can be linked to the unspecified “few minor issues” because the respondent did not provide details and no defect ticket or reproduction was supplied. Do not claim that a particular bug was fixed on the basis of this survey alone.
 
-Separately, a December 16 production-dependency audit found the `ws@8.22.0` advisory noted above. On December 19, the system repository lockfile update to `ws@8.23.2` was retested: `npm test` passed 15/15, `npm run build` completed successfully, and `npm audit --omit=dev` reported zero vulnerabilities. The correction was committed and pushed to the system repository as [`80b92d6`](https://github.com/arlrelandmedalla-ux/DevCor-SE2/commit/80b92d60ab51320448265ed3c25da67bd4aa0cf7). This maintenance correction is not linked to respondent feedback and is not a full application security test. The push may trigger Vercel deployment; its deployment status has not been verified here.
+Separately, a December 16 production-dependency audit found the `ws@8.22.0` advisory noted above. On December 19, the system repository lockfile update to `ws@8.23.2` was retested: `npm test` passed 15/15, `npm run build` completed successfully, and `npm audit --omit=dev` reported zero vulnerabilities. The correction was committed and pushed to the system repository as [`80b92d6`](https://github.com/arlrelandmedalla-ux/DevCor-SE2/commit/80b92d60ab51320448265ed3c25da67bd4aa0cf7). A Vercel Deployments screenshot supplied on December 19 shows this commit as **Production / Ready** with a displayed 13-second readiness time. The screenshot does not show the deployment ID or exact creation timestamp, and the Ready status is not a full application security test.
 
 The development team should log a reproducible issue if the respondent clarifies the minor issue. Existing safeguards and validations are described in [Technical Implementation](technical-implementation.md), but they are not represented as corrective actions caused by this evaluation.
 
