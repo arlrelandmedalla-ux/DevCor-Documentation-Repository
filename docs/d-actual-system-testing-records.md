@@ -8,7 +8,7 @@ This section combines:
 2. The signed client authorization letter for staging-site testing and the testing photos/videos supplied for December 2, 4, and 9, 2026.
 3. The system repository's automated test suite, build command, and production-dependency audit run from the project workspace on December 16, 2026.
 4. The project proponent's Vercel deployment-detail link and read-only dashboard/CLI metadata inspected on December 16–17, 2026. The retained history includes a READY Production deployment from November 28, before testing, whose alias list includes the test URL; the records do not show whether that alias remained assigned to it for every day of the authorized period.
-5. Project-proponent report on December 16, 2026 that the testing URL was `https://accessibility-enhanced-accounting-web-portal.vercel.app/`, the same URL named in the authorization letter.
+5. The project proponent's December 16 report, reconfirmed on December 19, 2026, that `https://accessibility-enhanced-accounting-web-portal.vercel.app/` was the **only URL used for testing** and is the URL named in the authorization letter. This confirms the reported URL, not which Vercel deployment or commit it resolved to during each testing date.
 6. A Vercel Deployments screenshot supplied on December 19, 2026, showing the system-repository commit `80b92d6` on `main` as **Production / Ready**, with a displayed 13-second readiness time. The screenshot does not show the deployment ID or exact creation timestamp.
 
 The CSV contains respondent names and organization information. This report does not reproduce those direct identifiers. The original CSV is left unchanged outside this documentation repository; the statistics below are an aggregate summary. Preserve the submitted evaluation export as the group's official source record.
@@ -21,7 +21,7 @@ The signed authorization letter is dated November 27, 2026 and grants use of the
 
 ### Stakeholder evaluation procedure
 
-- The authorization letter labels `https://accessibility-enhanced-accounting-web-portal.vercel.app/` as a **staging/test website** and authorizes remote testing during the stated period; the project proponent reports this is the URL the client used.
+- The authorization letter labels `https://accessibility-enhanced-accounting-web-portal.vercel.app/` as a **staging/test website** and authorizes remote testing during the stated period; the project proponent confirms this was the only URL used for testing.
 - Vercel metadata shows the closest retained pre-test deployment was READY / **Production**, created November 28, and its alias list includes that URL. Available records do not prove which target the alias resolved to on each testing date. This production-versus-staging label discrepancy is documented in [E. Deployment Records](e-deployment-records.md).
 - The letter describes remote navigation, user acceptance testing against actual workflows, and collection of observations, technical issues, evaluation feedback, and screenshots/photos.
 - Respondents selected their relationship to the system and whether they personally used or tested it.
